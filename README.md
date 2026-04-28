@@ -32,8 +32,7 @@ This project aimed to answer a few simple but relevant questions:
 
 1. Who receives the largest amounts of public funding?  
 2. Is the money broadly distributed or concentrated among a few organizations?  
-3. How transparent is the dataset in practice?  
-4. What can anonymized records tell us about the limits of open data?
+3. What are the limits of open data in practice?
 
 ---
 
@@ -69,7 +68,7 @@ The top 10 beneficiaries received approximately **€72.8 million**, representin
 
 Among the largest recipients were Cruz Roja Española, Cáritas Diocesana de Madrid, and Fundación del Teatro Real.
 
-This suggests that part of the subsidy system supports organizations with existing infrastructure and social reach.
+This suggests that part of the subsidy system supports organizations with existing infrastructure and social reach. Whether this reflects efficiency or entrenchment is a question worth exploring further.
 
 ### 3. Transparency has visible limits
 
